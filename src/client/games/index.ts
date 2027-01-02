@@ -306,6 +306,9 @@ import { blackjackGame } from './blackjack/index.ts'
 import { flooditGame } from './floodit/index.ts'
 import { coinpusherGame } from './coinpusher/index.ts'
 import { slingshotGame } from './slingshot/index.ts'
+import { ticTacToeGame } from './tictactoe/index.ts'
+import { dotsAndBoxesGame } from './dotsandboxes/index.ts'
+import { pigDiceGame } from './pigdice/index.ts'
 import { holeGame } from './hole/index.ts'
 import { steadyhandGame } from './steadyhand/index.ts'
 
@@ -386,6 +389,7 @@ export function registerBuiltinGames(): void {
     trailmemoryGame, draughtsGame, planarityGame, banqiGame,
     dicedungeonGame, pixelpainterGame, timelineGame, ludoGame,
     screwsortGame, bloomGame, typefallGame, rotationGame,
+    ticTacToeGame, dotsAndBoxesGame, pigDiceGame,
     lamplightGame, towerbuildGame, cipherwheelGame,
     gardenpathGame, dolphindiveGame, dominoshuffleGame, cloudseedsGame,
     origamifoldGame, celllifeGame, sonardeductGame, orbitdockGame,

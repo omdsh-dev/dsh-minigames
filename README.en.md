@@ -108,6 +108,11 @@ est includes `@dsh-external/dsh-minigames` and `/plugins/@dsh-external/dsh-minig
 
 ## Changelog
 
+### 2027-01-02 · v0.12.43 — three new games: Tic-Tac-Toe / Dots and Boxes / Pig (306 games)
+
+- **Added**: 🎮 **Tic-Tac-Toe** (you play X and move first; the AI runs alpha-beta minimax, prefers the fastest win and randomises among equal moves, so it never loses); ⬜ **Dots and Boxes** (4x4 lattice, completing a box grants another turn; the AI takes available boxes, avoids three-sided boxes and gives away the shortest chain when forced); 🎲 **Pig** (roll to build a turn total, a 1 wipes it and passes, H banks it, first to 100 wins; the AI banks at 20 and pushes when it can win or the opponent is close). All three are pure Canvas with no asset files and sit in the Board category.
+- **Quality**: each game has its own logic suite (rule edges, geometry inversion, AI decisions, seeded full-game simulations with no illegal move or stall — 37 cases), plus a renderer smoke suite driving a fake 2D context through empty, hover, paused, AI-turn and won/lost/drawn states. The tic-tac-toe AI never loses across 60 seeded random games in either seat and draws all 10 self-play games. Whole repository: 313 files / 3523 tests, typecheck and build green.
+- **Verified**: active on dsh 0.4.0-rc.2 (2027-01-02); compatibility.json copies the v0.12.42 support list for v0.12.43 (0.1.2-alpha.1 through 0.4.0-rc.2, 48 versions).
 ### 2026-12-19 · v0.12.39 — declare dsh-v0.3.0-rc.1 ~ rc.4 support
 
 - **Declaration**: supports dsh-v0.3.0-rc.1 / rc.2 / rc.3 / rc.4 (verified live 2026-12-19: active with zero adaptation on rc.4, all 286 games playable; since rc.1 the 0.3.0 line is the default install — Cordis 4.0.0-rc.12, the session responsibility re-split and the standardized front-end artifact loading do not touch this plugin's injection surface, as it is a pure browser bundle with no host-side service dependency).
