@@ -389,11 +389,12 @@ export function registerBuiltinGames(): void {
     trailmemoryGame, draughtsGame, planarityGame, banqiGame,
     dicedungeonGame, pixelpainterGame, timelineGame, ludoGame,
     screwsortGame, bloomGame, typefallGame, rotationGame,
-    ticTacToeGame, dotsAndBoxesGame, pigDiceGame,
     lamplightGame, towerbuildGame, cipherwheelGame,
     gardenpathGame, dolphindiveGame, dominoshuffleGame, cloudseedsGame,
     origamifoldGame, celllifeGame, sonardeductGame, orbitdockGame,
     fireworksGame, penaltykickGame, bunnybreedGame, loomweaveGame, atcGame, trainyardGame, blacksmithGame, kiteGame, lighthouseGame, sumoGame, hexmatchGame, jumpRopeGame, climbGame, changeGame, volcanoGame, potteryGame, tightropeGame, shuffleboardGame, balloondriftGame, wreckingGame, barbershopGame, paperplaneGame, carouselGame, weatherfrontGame, fossilGame, bungeeGame, dragonboatGame, sawmillGame, goldfishGame, gondolaGame, nightwatchGame, pogsGame, spinningtopGame, fireflyGame, touhuGame, beaverGame, squirrelGame, hooprollingGame, dumplingGame, chameleonGame, ramenpullGame, salmonrunGame, liondanceGame, spiderwebGame, pickstickGame, stoneskipGame, nineringsGame, bubblewandGame, sugarartGame, lubanlockGame, papercutGame, eaglehenGame, sandbagGame,
+    // v0.12.43: newest games append here, at the very end (picker order = registration order).
+    ticTacToeGame, dotsAndBoxesGame, pigDiceGame,
   ]) {
     if (getGame(game.id) === undefined) registerGame(game)
   }
