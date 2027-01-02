@@ -150,7 +150,7 @@ export const pigDiceGame: MiniGameDefinition = {
   id: 'pigdice',
   title: '骰子猪 Pig',
   icon: '🎲',
-  description: '掷骰累积本轮分数，掷到 1 清零换人，存入才落袋；先到 100 胜。AI 满 20 分存入。',
+  description: '只有掷出 1 才会清零本轮；没有累计上限，先存入 100 分获胜。AI 满 20 分存入。',
   controls: ['空格 / 点击：掷骰', 'H：存入', 'R：重开', 'P：暂停'],
   create: createPigGame,
 }

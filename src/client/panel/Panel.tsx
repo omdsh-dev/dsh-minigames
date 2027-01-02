@@ -558,6 +558,14 @@ const GameArea = memo(function GameArea({ game, onScore }: GameAreaProps): React
         <button
           type="button"
           className="dmg-icon-btn"
+          title="查看游戏说明"
+          onClick={() => { setAnnouncing(true); hostRef.current?.focus({ preventScroll: true }) }}
+        >
+          说明 ⓘ
+        </button>
+        <button
+          type="button"
+          className="dmg-icon-btn"
           onClick={() => setUserPaused(prev => !prev)}
         >
           {userPaused ? '继续 ▶' : '暂停 ⏸'}

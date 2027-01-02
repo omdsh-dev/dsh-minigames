@@ -108,6 +108,12 @@ est includes `@dsh-external/dsh-minigames` and `/plugins/@dsh-external/dsh-minig
 
 ## Changelog
 
+### 2027-01-02 · v0.12.44 — toolbar Help button + clearer Pig rules
+
+- **Added**: a 「说明 ⓘ」 button in the game window toolbar reopens the entry card (description + controls) at any time; the game pauses behind it and resumes on click or any key. Panel-level, available to all 306 games.
+- **Fixed**: the Pig description now reads "Only a 1 wipes the turn; there is no turn cap — bank 100 to win", removing the impression of an accumulating limit. Rules and AI policy unchanged.
+- **Order**: the three v0.12.43 games moved to the very end of the registry (bottom of the All and Board tabs), as usual for new games.
+- **Verified**: typecheck / build green, 314 test files / 3523 tests; compatibility.json copies the v0.12.43 support list for v0.12.44 (48 DSH versions).
 ### 2027-01-02 · v0.12.43 — three new games: Tic-Tac-Toe / Dots and Boxes / Pig (306 games)
 
 - **Added**: 🎮 **Tic-Tac-Toe** (you play X and move first; the AI runs alpha-beta minimax, prefers the fastest win and randomises among equal moves, so it never loses); ⬜ **Dots and Boxes** (4x4 lattice, completing a box grants another turn; the AI takes available boxes, avoids three-sided boxes and gives away the shortest chain when forced); 🎲 **Pig** (roll to build a turn total, a 1 wipes it and passes, H banks it, first to 100 wins; the AI banks at 20 and pushes when it can win or the opponent is close). All three are pure Canvas with no asset files and sit in the Board category.
